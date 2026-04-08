@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inventario</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <h2>KatalinaSport</h2>
+
+    <a href="inicio.html">Inicio</a>
+    <a href="inventario.html">Inventario</a>
+    <a href="usuarios.html">Usuarios</a>
+    <a href="reportes.html">Reportes</a>
+
+    <!-- Ahora solo redirige -->
+    <a href="login.html" class="btn-salir">Salir</a>
+
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+<div class="topbar">
+
+    <button class="btn-menu">☰</button>
+
+    <!-- Menú fijo -->
+    <div class="menu visto">
+        <a href="perfil.html">Perfil</a>
+        <a href="login.html">Cerrar sesión</a>
+    </div>
+
+</div>
+
+<!-- FORMULARIO (visual) -->
+<div class="card form-producto">
+
+    <h3>Agregar producto</h3>
+
+    <form>
+        <div class="form-grid">
+            <input placeholder="Nombre del producto">
+            <input type="number" placeholder="Cantidad">
+            <input type="number" placeholder="Valor">
+        </div>
+
+        <button type="submit" class="btn-agregar">Agregar</button>
+    </form>
+
+</div>
+
+<!-- TABLA (estática) -->
+<div class="card">
+
+    <h3>Inventario</h3>
+
+    <table class="tabla">
+        <thead>
+            <tr>
+                <th>Imagen</th>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Valor</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td><img src="balon.avif" class="img-producto"></td>
+                <td>Balon De Futbol Adidas</td>
+                <td>20</td>
+                <td>$139.0950</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="guayos.avif" class="img-producto"></td>
+                <td>Guayos Adidas</td>
+                <td>80</td>
+                <td>$349.965</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="raqueta.jpg" class="img-producto"></td>
+                <td>Raqueta De Tenis</td>
+                <td>10</td>
+                <td>$142.990</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="colombia.webp" class="img-producto"></td>
+                <td>Camisa De Colombia</td>
+                <td>100</td>
+                <td>$379.990</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="nike.avif" class="img-producto"></td>
+                <td>Nike</td>
+                <td>300</td>
+                <td>$395.970</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="pesas.jpg" class="img-producto"></td>
+                <td>Pesas</td>
+                <td>40</td>
+                <td>$85.190</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="sudadera.jpg" class="img-producto"></td>
+                <td>Nike Sudadera</td>
+                <td>50</td>
+                <td>$173.392</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="kit.jpg" class="img-producto"></td>
+                <td>Kit De Entrenamiento</td>
+                <td>60</td>
+                <td>$66.455</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="bolso.avif" class="img-producto"></td>
+                <td>Bolso Deporte</td>
+                <td>10</td>
+                <td>$183.290</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="messi.jpg" class="img-producto"></td>
+                <td>Camisa De Messi</td>
+                <td>100</td>
+                <td>$400.000</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="inter.avif" class="img-producto"></td>
+                <td>Camisa Inter De Miami</td>
+                <td>400</td>
+                <td>$367.750</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td><img src="guayosnike.jpg" class="img-producto"></td>
+                <td>Guayos Nike</td>
+                <td>500</td>
+                <td>$359.970</td>
+                <td>Disponible</td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+</main>
+
+</div>
+
+</body>
+</html>
+
+
